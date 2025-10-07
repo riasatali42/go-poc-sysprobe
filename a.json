@@ -1,0 +1,3689 @@
+{
+  "processes": [
+    {
+      "pid": 0,
+      "ppid": 0,
+      "name": "System Idle Process",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4,
+      "ppid": 0,
+      "name": "System",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 108,
+      "ppid": 4,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 140,
+      "ppid": 4,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 492,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=26 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1794556183 --metrics-shmem-handle=6616,i,11230855120592132411,8116625870521869177,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=4076 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831153020,
+      "cpuPercent": 0.41168696615620254,
+      "memBytes": 220233728
+    },
+    {
+      "pid": 568,
+      "ppid": 4,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 652,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=video_capture.mojom.VideoCaptureService --lang=en-US --service-sandbox-type=none --video-capture-use-gpu-memory-buffer --no-pre-read-main-dll --metrics-shmem-handle=8508,i,2199569866438949229,4172991748649177571,524288 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8488 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831163206,
+      "cpuPercent": 0.00915737187953395,
+      "memBytes": 73920512
+    },
+    {
+      "pid": 696,
+      "ppid": 484,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 748,
+      "ppid": 1196,
+      "name": "backgroundTaskHost.exe",
+      "exe": "C:\\Windows\\System32\\backgroundTaskHost.exe",
+      "cmdline": "\"C:\\WINDOWS\\system32\\backgroundTaskHost.exe\" -ServerName:App.AppXapskvk16gk8da8kch5g4qxh42vxccved.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759830594230,
+      "cpuPercent": 0.0008652362788935956,
+      "memBytes": 1376256
+    },
+    {
+      "pid": 752,
+      "ppid": 892,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 796,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 900,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829566710,
+      "cpuPercent": 0.001325597847756537,
+      "memBytes": 28811264
+    },
+    {
+      "pid": 948,
+      "ppid": 892,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1036,
+      "ppid": 752,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1052,
+      "ppid": 3572,
+      "name": "ETDCtrl.exe",
+      "exe": "C:\\Windows\\System32\\ETDCtrl.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\ETDCtrl.exe",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382643,
+      "cpuPercent": 0.0007409538376154626,
+      "memBytes": 15536128
+    },
+    {
+      "pid": 1056,
+      "ppid": 752,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1076,
+      "ppid": 752,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1088,
+      "ppid": 1196,
+      "name": "StoreDesktopExtension.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_22508.1401.7.0_x64__8wekyb3d8bbwe\\WinStore.DesktopExtension\\StoreDesktopExtension.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\Microsoft.WindowsStore_22508.1401.7.0_x64__8wekyb3d8bbwe\\WinStore.DesktopExtension\\StoreDesktopExtension.exe\" -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759836366785,
+      "cpuPercent": 0.006461303611402885,
+      "memBytes": 26214400
+    },
+    {
+      "pid": 1140,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1196,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1224,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1296,
+      "ppid": 752,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1340,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1380,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1416,
+      "ppid": 11124,
+      "name": "powershell.exe",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "cmdline": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -noexit -command \"try { . \\\"c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\out\\vs\\workbench\\contrib\\terminal\\common\\scripts\\shellIntegration.ps1\\\" } catch {}\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759835475002,
+      "cpuPercent": 0.015339834325340682,
+      "memBytes": 99471360
+    },
+    {
+      "pid": 1424,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1488,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1540,
+      "ppid": 2200,
+      "name": "taskhostw.exe",
+      "exe": "C:\\Windows\\System32\\taskhostw.exe",
+      "cmdline": "taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382847,
+      "cpuPercent": 0.005001526948542377,
+      "memBytes": 19177472
+    },
+    {
+      "pid": 1584,
+      "ppid": 484,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1644,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1696,
+      "ppid": 1584,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1712,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1724,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1740,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1748,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1764,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1772,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=8 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=45658955 --metrics-shmem-handle=5052,i,958692836070246817,3302296261157590648,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=4856 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829403977,
+      "cpuPercent": 0.014299370624030285,
+      "memBytes": 86515712
+    },
+    {
+      "pid": 1940,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 1948,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2024,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2040,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2152,
+      "ppid": 1584,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2164,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=39 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1835332889 --metrics-shmem-handle=9776,i,11623063905243118924,14973408821845904675,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=9256 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831193797,
+      "cpuPercent": 0.05378141192113906,
+      "memBytes": 196194304
+    },
+    {
+      "pid": 2192,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2200,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2236,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2256,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2280,
+      "ppid": 17616,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:\\Users\\riasat\\.windsurf\\extensions\\formulahendry.auto-rename-tag-0.1.10\\packages\\server\\dist\\serverMain.js --node-ipc --clientProcessId=17616",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831148676,
+      "cpuPercent": 0.0007028603212249956,
+      "memBytes": 113504256
+    },
+    {
+      "pid": 2328,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2336,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-pre-read-main-dll --startup-read-main-dll --metrics-shmem-handle=2040,i,14024118791086342003,11894907738639171826,524288 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=1684 /prefetch:11",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829451027,
+      "cpuPercent": 0.09841684702092791,
+      "memBytes": 56565760
+    },
+    {
+      "pid": 2356,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2380,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2448,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2464,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=gpu-process --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --gpu-preferences=UAAAAAAAAADgAAAEAAAAAAAAAAAAAAAAAABgAAEAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA --field-trial-handle=1736,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=1728 /prefetch:2",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829416015,
+      "cpuPercent": 3.6572989154319018,
+      "memBytes": 294187008
+    },
+    {
+      "pid": 2472,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=51 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1837503023 --metrics-shmem-handle=10176,i,14465191478919593352,4966357315756776823,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=9852 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831195967,
+      "cpuPercent": 0.04813561094019221,
+      "memBytes": 117415936
+    },
+    {
+      "pid": 2528,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2632,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2696,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2720,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2772,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 2780,
+      "ppid": 16980,
+      "name": "node.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Roaming\\nvm\\v20.19.3\\node.exe",
+      "cmdline": "\"C:\\Program Files\\nodejs\\\\node.exe\"  \"C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npx-cli.js\" -y @modelcontextprotocol/server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829439095,
+      "cpuPercent": 0.11748378492085594,
+      "memBytes": 72105984
+    },
+    {
+      "pid": 2840,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=1964,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=1852 /prefetch:11",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829416050,
+      "cpuPercent": 0.07234256496311783,
+      "memBytes": 57995264
+    },
+    {
+      "pid": 2968,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3032,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3088,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3144,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3164,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3264,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3320,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3456,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3524,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3572,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3580,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3588,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3668,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3680,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3704,
+      "ppid": 4,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3724,
+      "ppid": 16172,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\json-language-features\\server\\dist\\node\\jsonServerMain --node-ipc --clientProcessId=16172",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829450382,
+      "cpuPercent": 0.00448157100769825,
+      "memBytes": 108384256
+    },
+    {
+      "pid": 3820,
+      "ppid": 11124,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\\\?\\C:\\WINDOWS\\system32\\conhost.exe --headless --width 80 --height 30 --signal 0x410 --server 0x59c",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831151447,
+      "cpuPercent": 0.0002343793774028486,
+      "memBytes": 6504448
+    },
+    {
+      "pid": 3824,
+      "ppid": 2696,
+      "name": "sihost.exe",
+      "exe": "C:\\Windows\\System32\\sihost.exe",
+      "cmdline": "sihost.exe",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382684,
+      "cpuPercent": 0.02167229307032565,
+      "memBytes": 34557952
+    },
+    {
+      "pid": 3864,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3908,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 3968,
+      "ppid": 10428,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --folder-uri \"file:///d%3A/Smarter_Services/Codebase/gooo/poc1\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829415035,
+      "cpuPercent": 0.274084586153948,
+      "memBytes": 180584448
+    },
+    {
+      "pid": 4036,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4044,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=crashpad-handler \"--user-data-dir=C:\\Users\\riasat\\AppData\\Local\\Microsoft\\Edge\\User Data\" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler \"--database=C:\\Users\\riasat\\AppData\\Local\\Microsoft\\Edge\\User Data\\Crashpad\" \"--metrics-dir=C:\\Users\\riasat\\AppData\\Local\\Microsoft\\Edge\\User Data\" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=141.0.7390.55 \"--annotation=exe=C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=141.0.3537.57 --initial-client-data=0x2f8,0x2fc,0x300,0x2f4,0x308,0x7ffdeefda9d8,0x7ffdeefda9e4,0x7ffdeefda9f0",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829450890,
+      "cpuPercent": 0,
+      "memBytes": 7770112
+    },
+    {
+      "pid": 4124,
+      "ppid": 6084,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4152,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=renderer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-user-model-id=Exafunction.Windsurf --app-path=\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\" --enable-sandbox --enable-blink-features=HighlightAPI --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=9 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=63127943 --field-trial-handle=4464,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4476 --vscode-window-config=vscode:c0897ab6-1687-4f54-9045-2ca2f049186c /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829421458,
+      "cpuPercent": 2.3251686007221197,
+      "memBytes": 675794944
+    },
+    {
+      "pid": 4176,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=gpu-process --no-pre-read-main-dll --gpu-preferences=SAAAAAAAAADgAAAIAAAAAAAAAAAAAGAAAQAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --metrics-shmem-handle=1776,i,17116402234658535802,15317967929928840460,262144 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=1928 /prefetch:2",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829402871,
+      "cpuPercent": 0.23191029355140402,
+      "memBytes": 272670720
+    },
+    {
+      "pid": 4264,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4288,
+      "ppid": 10428,
+      "name": "AdobeCollabSync.exe",
+      "exe": "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe",
+      "cmdline": "\"C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829388996,
+      "cpuPercent": 0.00037074184292734496,
+      "memBytes": 23109632
+    },
+    {
+      "pid": 4312,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4344,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4356,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=3672,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=3704 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829418569,
+      "cpuPercent": 0.06399200031106193,
+      "memBytes": 115998720
+    },
+    {
+      "pid": 4400,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4548,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4568,
+      "ppid": 4312,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4580,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4584,
+      "ppid": 4568,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4600,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4668,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4692,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4712,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4720,
+      "ppid": 1036,
+      "name": "AnyDesk.exe",
+      "exe": "C:\\Program Files (x86)\\AnyDesk\\AnyDesk.exe",
+      "cmdline": "",
+      "username": "",
+      "createTime": 1759829374798,
+      "cpuPercent": 0.010548304779867363,
+      "memBytes": 44457984
+    },
+    {
+      "pid": 4740,
+      "ppid": 1036,
+      "name": "agent_ovpnconnect.exe",
+      "exe": "C:\\Program Files\\OpenVPN Connect\\agent_ovpnconnect.exe",
+      "cmdline": "",
+      "username": "",
+      "createTime": 1759829374803,
+      "cpuPercent": 0.0007402319498746166,
+      "memBytes": 11870208
+    },
+    {
+      "pid": 4780,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4792,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4804,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4816,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4824,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4960,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 4988,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k LocalService -p -s NPSMSvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829685503,
+      "cpuPercent": 0.00038425458626272635,
+      "memBytes": 13869056
+    },
+    {
+      "pid": 4996,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5028,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5076,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5084,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5092,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5172,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5200,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5216,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5236,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=19 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=111187082 --skip-read-main-dll --metrics-shmem-handle=7880,i,3108678819669272327,966306763661499590,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=8124 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829469506,
+      "cpuPercent": 0.6565420076265713,
+      "memBytes": 14696448
+    },
+    {
+      "pid": 5256,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5352,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5364,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5396,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5416,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5440,
+      "ppid": 1036,
+      "name": "ovpnhelper_service.exe",
+      "exe": "C:\\Program Files\\OpenVPN Connect\\ovpnhelper_service.exe",
+      "cmdline": "",
+      "username": "",
+      "createTime": 1759829375023,
+      "cpuPercent": 0.00018506070662044417,
+      "memBytes": 11264000
+    },
+    {
+      "pid": 5520,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5528,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5580,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5588,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5648,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5680,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=50 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1818881328 --metrics-shmem-handle=9112,i,5582742965047896937,10552078823789324228,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=9016 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831177345,
+      "cpuPercent": 0.05764484071125732,
+      "memBytes": 97492992
+    },
+    {
+      "pid": 5700,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5748,
+      "ppid": 6084,
+      "name": "tposd.exe",
+      "exe": "C:\\Windows\\System32\\DriverStore\\FileRepository\\FN46CA~1.INF\\driver\\tposd.exe",
+      "cmdline": "C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\FN46CA~1.INF\\driver\\TPOSD.EXE /UEFI\\\\.\\pipe\\{C6A9690C-33AE-4a55-8B65-9498CC0A7B34}.B38254FD-E803-4CE9-9173-710033A3AD64OnScreenDisplay",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382671,
+      "cpuPercent": 0.0005556831092133181,
+      "memBytes": 10645504
+    },
+    {
+      "pid": 5776,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5872,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=44 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1795014779 --metrics-shmem-handle=6304,i,442435427904908160,10430558393245479619,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=2952 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831153478,
+      "cpuPercent": 0.3540071663662468,
+      "memBytes": 273362944
+    },
+    {
+      "pid": 5928,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5936,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5944,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5956,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5964,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 5972,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6004,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=67 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1887131645 --metrics-shmem-handle=10432,i,4409310017253485781,11733058625204602614,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=10464 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831245595,
+      "cpuPercent": 0.029478076552628185,
+      "memBytes": 85102592
+    },
+    {
+      "pid": 6036,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6084,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6100,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6112,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6264,
+      "ppid": 19204,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837802086,
+      "cpuPercent": 0,
+      "memBytes": 8282112
+    },
+    {
+      "pid": 6288,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=93075762 --ram-no-pressure-read-main-dll --metrics-shmem-handle=3328,i,1181185419294181091,3536042718727339827,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=3232 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829451426,
+      "cpuPercent": 0.10663324506667668,
+      "memBytes": 13111296
+    },
+    {
+      "pid": 6444,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=29 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1797006284 --metrics-shmem-handle=1596,i,7983797854906425717,595784748720971811,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=6572 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831155470,
+      "cpuPercent": 0.24881463190489062,
+      "memBytes": 196034560
+    },
+    {
+      "pid": 6528,
+      "ppid": 5776,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6600,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=109 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=7926168749 --metrics-shmem-handle=12052,i,6407244200687323208,11097679140892690188,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=11552 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837284651,
+      "cpuPercent": 0.005855666220474582,
+      "memBytes": 29564928
+    },
+    {
+      "pid": 6624,
+      "ppid": 6528,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6632,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k LocalSystemNetworkRestricted -p -s webthreatdefusersvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382772,
+      "cpuPercent": 0.0001852277815093399,
+      "memBytes": 7528448
+    },
+    {
+      "pid": 6688,
+      "ppid": 1196,
+      "name": "WhatsApp.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\5319275A.WhatsAppDesktop_2.2539.2.0_x64__cv1g1gvanyjgm\\WhatsApp.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\5319275A.WhatsAppDesktop_2.2539.2.0_x64__cv1g1gvanyjgm\\WhatsApp.exe\" -ServerName:App.AppXkf4yh0averk473g9chjmra34tgccdh3d.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829563692,
+      "cpuPercent": 0.0056786191626183756,
+      "memBytes": 39870464
+    },
+    {
+      "pid": 6756,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 6832,
+      "ppid": 3144,
+      "name": "igfxEMN.exe",
+      "exe": "C:\\Windows\\System32\\DriverStore\\FileRepository\\cui_dch.inf_amd64_0d0d51710a6b14d0\\igfxEMN.exe",
+      "cmdline": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\cui_dch.inf_amd64_0d0d51710a6b14d0\\igfxEMN.exe\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382761,
+      "cpuPercent": 0.0050011336508708915,
+      "memBytes": 14241792
+    },
+    {
+      "pid": 6920,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 7032,
+      "ppid": 18000,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 7160,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 7180,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe --type=crashpad-handler --user-data-dir=C:\\Users\\riasat\\AppData\\Roaming\\Windsurf /prefetch:4 --no-rate-limit --monitor-self-annotation=ptype=crashpad-handler --database=C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\\Crashpad --annotation=_companyName=Exafunction --annotation=_productName=Windsurf --annotation=_version=1.99.3 --annotation=plat=Win64 --annotation=prod=Electron --annotation=ver=34.4.0 --initial-client-data=0x488,0x48c,0x490,0x484,0x408,0x7ff762f2ba74,0x7ff762f2ba80,0x7ff762f2ba90",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829415868,
+      "cpuPercent": 0,
+      "memBytes": 34684928
+    },
+    {
+      "pid": 7324,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831727629,
+      "cpuPercent": 0.003591514228861015,
+      "memBytes": 36409344
+    },
+    {
+      "pid": 7376,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 7460,
+      "ppid": 4792,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 7716,
+      "ppid": 1196,
+      "name": "WindowsTerminal.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.22.12111.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.22.12111.0_x64__8wekyb3d8bbwe\\WindowsTerminal.exe\" -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837802158,
+      "cpuPercent": 1.1551465289510217,
+      "memBytes": 115814400
+    },
+    {
+      "pid": 7976,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=crashpad-handler \"--user-data-dir=C:\\Users\\riasat\\AppData\\Local\\Google\\Chrome\\User Data\" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler \"--database=C:\\Users\\riasat\\AppData\\Local\\Google\\Chrome\\User Data\\Crashpad\" --url=https://clients2.google.com/cr/report --annotation=channel= --annotation=plat=Win64 --annotation=prod=Chrome --annotation=ver=140.0.7339.208 --initial-client-data=0x160,0x164,0x168,0x13c,0x16c,0x7ffdf169e728,0x7ffdf169e734,0x7ffdf169e740",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829402494,
+      "cpuPercent": 0.00018566044652627899,
+      "memBytes": 8384512
+    },
+    {
+      "pid": 8028,
+      "ppid": 5520,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8040,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8116,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8196,
+      "ppid": 10428,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --profile-directory=Default",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829450575,
+      "cpuPercent": 0.24069087005698594,
+      "memBytes": 247607296
+    },
+    {
+      "pid": 8236,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8248,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --video-capture-use-gpu-memory-buffer --no-pre-read-main-dll --metrics-shmem-handle=8496,i,8140689612704485258,3261097360431931676,524288 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8404 /prefetch:12",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831163206,
+      "cpuPercent": 0.0030521162460894766,
+      "memBytes": 21852160
+    },
+    {
+      "pid": 8284,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k DevicesFlow -s DevicesFlowUserSvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759836927158,
+      "cpuPercent": 0.0052593346807012385,
+      "memBytes": 11399168
+    },
+    {
+      "pid": 8448,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8500,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8512,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8532,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8540,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8692,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8700,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8708,
+      "ppid": 8028,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8724,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384331,
+      "cpuPercent": 0.005372509729214219,
+      "memBytes": 26517504
+    },
+    {
+      "pid": 8772,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=20 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=102767074 --skip-read-main-dll --metrics-shmem-handle=7848,i,11908298329090594126,3601663071078667867,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=7720 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829461087,
+      "cpuPercent": 0.08787133768938078,
+      "memBytes": 13197312
+    },
+    {
+      "pid": 8824,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384262,
+      "cpuPercent": 0.007595545962675328,
+      "memBytes": 31404032
+    },
+    {
+      "pid": 8908,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 8952,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=44758231 --metrics-shmem-handle=3372,i,8758362904257904276,3213590229029200253,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=3400 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829403076,
+      "cpuPercent": 0.024322917490357625,
+      "memBytes": 103165952
+    },
+    {
+      "pid": 9420,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 9532,
+      "ppid": 1196,
+      "name": "ApplicationFrameHost.exe",
+      "exe": "C:\\Windows\\System32\\ApplicationFrameHost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\ApplicationFrameHost.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829713650,
+      "cpuPercent": 0.0005783568098446113,
+      "memBytes": 37122048
+    },
+    {
+      "pid": 9540,
+      "ppid": 2200,
+      "name": "PowerMgr.exe",
+      "exe": "C:\\Windows\\SysWOW64\\Lenovo\\PowerMgr\\PowerMgr.exe",
+      "cmdline": "\"C:\\WINDOWS\\SysWOW64\\Lenovo\\PowerMgr\\PowerMgr.exe\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382906,
+      "cpuPercent": 0.009261334011349173,
+      "memBytes": 6615040
+    },
+    {
+      "pid": 9616,
+      "ppid": 4824,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 9960,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k UnistackSvcGroup -s CDPUserSvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382745,
+      "cpuPercent": 0.005186238619628525,
+      "memBytes": 26226688
+    },
+    {
+      "pid": 10048,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k UnistackSvcGroup -s WpnUserService",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829382815,
+      "cpuPercent": 0.023708699207130854,
+      "memBytes": 32677888
+    },
+    {
+      "pid": 10072,
+      "ppid": 1196,
+      "name": "SystemSettings.exe",
+      "exe": "C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe",
+      "cmdline": "\"C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe\" -ServerName:microsoft.windows.immersivecontrolpanel",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829713647,
+      "cpuPercent": 0.005012400935376919,
+      "memBytes": 2060288
+    },
+    {
+      "pid": 10140,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 10188,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --extension-process --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=35 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1800905343 --metrics-shmem-handle=7880,i,14445083126259694910,6247768437975358138,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8124 /prefetch:9",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831159369,
+      "cpuPercent": 0.06687189590815276,
+      "memBytes": 63819776
+    },
+    {
+      "pid": 10280,
+      "ppid": 14296,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831151801,
+      "cpuPercent": 0.0004687433336166831,
+      "memBytes": 10641408
+    },
+    {
+      "pid": 10340,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 10372,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 10388,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=gpu-process --no-pre-read-main-dll --gpu-preferences=SAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --startup-read-main-dll --metrics-shmem-handle=1724,i,3778566239734404755,2847374070139098753,262144 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=1880 /prefetch:2",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829451026,
+      "cpuPercent": 0.12175005098077082,
+      "memBytes": 204210176
+    },
+    {
+      "pid": 10428,
+      "ppid": 10332,
+      "name": "explorer.exe",
+      "exe": "C:\\Windows\\explorer.exe",
+      "cmdline": "C:\\WINDOWS\\Explorer.EXE",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829383097,
+      "cpuPercent": 0.2572836093534865,
+      "memBytes": 315789312
+    },
+    {
+      "pid": 10532,
+      "ppid": 4288,
+      "name": "AdobeCollabSync.exe",
+      "exe": "C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe",
+      "cmdline": "\"C:\\Program Files\\Adobe\\Acrobat DC\\Acrobat\\AdobeCollabSync.exe\"  --type=collab-renderer --proc=4288",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829389698,
+      "cpuPercent": 0.04634358109671303,
+      "memBytes": 38301696
+    },
+    {
+      "pid": 10632,
+      "ppid": 1196,
+      "name": "Widgets.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_525.24401.50.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_525.24401.50.0_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe\" -ServerName:Microsoft.Windows.DashboardServer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384204,
+      "cpuPercent": 0.006483871507909123,
+      "memBytes": 39309312
+    },
+    {
+      "pid": 10636,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --no-pre-read-main-dll --startup-read-main-dll --metrics-shmem-handle=2580,i,5591048105452591821,169651492144954762,524288 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=2592 /prefetch:13",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829451152,
+      "cpuPercent": 0.006535744295821689,
+      "memBytes": 21741568
+    },
+    {
+      "pid": 10668,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=32 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1804082029 --metrics-shmem-handle=8176,i,4622956989451842838,8723004722847530379,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8204 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831162546,
+      "cpuPercent": 0.24601640070911926,
+      "memBytes": 250200064
+    },
+    {
+      "pid": 10772,
+      "ppid": 4176,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "--process-start-args --startup",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829389759,
+      "cpuPercent": 0.08990695948313084,
+      "memBytes": 151904256
+    },
+    {
+      "pid": 10952,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Slack\" --standard-schemes=app,slack-webapp-dev --enable-sandbox --secure-schemes=app,slack-webapp-dev --bypasscsp-schemes=slack-webapp-dev --cors-schemes=slack-webapp-dev --fetch-schemes=slack-webapp-dev --service-worker-schemes=slack-webapp-dev --field-trial-handle=1712,i,1255954878838365140,16667756370269634152,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=AllowAggressiveThrottlingWithWebSocket,CalculateNativeWinOcclusion,EnableWatermarkView,EnumerateDevicesRelaxedCache,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,LogJsConsoleMessages,PostQuantumKyber,RequestInitiatorSiteLockEnfocement,ScreenAIOCREnabled,SkipEmptyDisplayHotplugEvent,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation,WebRtcHideLocalIpsWithMdns,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=2036 /prefetch:11",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829391263,
+      "cpuPercent": 0.019838671690659514,
+      "memBytes": 62468096
+    },
+    {
+      "pid": 11012,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=28 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1796528310 --metrics-shmem-handle=6828,i,3245721251024509769,5051179393586168893,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=6568 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831154992,
+      "cpuPercent": 0.3254607310525299,
+      "memBytes": 214269952
+    },
+    {
+      "pid": 11112,
+      "ppid": 1196,
+      "name": "StartMenuExperienceHost.exe",
+      "exe": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe",
+      "cmdline": "\"C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe\" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384091,
+      "cpuPercent": 0.015375770368987587,
+      "memBytes": 132296704
+    },
+    {
+      "pid": 11124,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=3464,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=2668 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829418334,
+      "cpuPercent": 0.07514612861678716,
+      "memBytes": 146890752
+    },
+    {
+      "pid": 11164,
+      "ppid": 1196,
+      "name": "SearchHost.exe",
+      "exe": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe",
+      "cmdline": "\"C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\SearchHost.exe\" -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384071,
+      "cpuPercent": 0.025379190874094147,
+      "memBytes": 210153472
+    },
+    {
+      "pid": 11192,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829383579,
+      "cpuPercent": 0.004816204700425581,
+      "memBytes": 29302784
+    },
+    {
+      "pid": 11276,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=60 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1860696724 --metrics-shmem-handle=10880,i,4957476505827932655,6689973655042552753,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=10268 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831219160,
+      "cpuPercent": 0.09186315812346488,
+      "memBytes": 119074816
+    },
+    {
+      "pid": 11424,
+      "ppid": 1196,
+      "name": "WidgetService.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\\WidgetService\\WidgetService.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\\WidgetService\\WidgetService.exe\" -RegisterProcessAsComServer -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829384637,
+      "cpuPercent": 0.0014820930058609834,
+      "memBytes": 20070400
+    },
+    {
+      "pid": 11448,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=38 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1797669090 --metrics-shmem-handle=7408,i,4712743353099566499,10582255388845789400,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7452 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831156133,
+      "cpuPercent": 0.3109743001633881,
+      "memBytes": 175546368
+    },
+    {
+      "pid": 11504,
+      "ppid": 1196,
+      "name": "dllhost.exe",
+      "exe": "C:\\Windows\\System32\\dllhost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{B21858C6-9711-4257-99C8-5C0084BEBCE1}",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759836928480,
+      "cpuPercent": 0,
+      "memBytes": 7196672
+    },
+    {
+      "pid": 11568,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k UdkSvcGroup -s UdkUserSvc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829385164,
+      "cpuPercent": 0,
+      "memBytes": 7634944
+    },
+    {
+      "pid": 11616,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=58 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1855519238 --metrics-shmem-handle=10756,i,18224927568330918953,5289253757971463999,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=9188 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831213983,
+      "cpuPercent": 0.018216206113124314,
+      "memBytes": 84287488
+    },
+    {
+      "pid": 11768,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 11792,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=6676,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=6652 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831146638,
+      "cpuPercent": 0.016393005313159396,
+      "memBytes": 130134016
+    },
+    {
+      "pid": 11820,
+      "ppid": 5588,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 11936,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --no-pre-read-main-dll --metrics-shmem-handle=2160,i,6654248606928550047,4138895300201602851,524288 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=2148 /prefetch:11",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829402875,
+      "cpuPercent": 0.25528540395848015,
+      "memBytes": 73863168
+    },
+    {
+      "pid": 12036,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=42 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1794525150 --metrics-shmem-handle=6988,i,13880836272298010117,13261319404197596372,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7072 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831152989,
+      "cpuPercent": 0.018752668041096297,
+      "memBytes": 94728192
+    },
+    {
+      "pid": 12088,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=52 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1838035996 --metrics-shmem-handle=9764,i,1308574536159857913,9036077140563250825,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=10056 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831196500,
+      "cpuPercent": 0.013449053698644815,
+      "memBytes": 82952192
+    },
+    {
+      "pid": 12132,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=10 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=100394230 --skip-read-main-dll --metrics-shmem-handle=5700,i,10059618961813436900,8627964078215252069,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=5752 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829458744,
+      "cpuPercent": 0.21306884212515012,
+      "memBytes": 13979648
+    },
+    {
+      "pid": 12208,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 12224,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 12264,
+      "ppid": 1196,
+      "name": "dllhost.exe",
+      "exe": "C:\\Windows\\System32\\dllhost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829385601,
+      "cpuPercent": 0.0018528110732582892,
+      "memBytes": 15523840
+    },
+    {
+      "pid": 12280,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=49 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1812651054 --metrics-shmem-handle=8844,i,244106789079566515,4237587449919783465,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7964 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831171115,
+      "cpuPercent": 0.004700927711581744,
+      "memBytes": 53231616
+    },
+    {
+      "pid": 12304,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k BthAppGroup -p -s BluetoothUserService",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759836929990,
+      "cpuPercent": 0.012306540211786274,
+      "memBytes": 10702848
+    },
+    {
+      "pid": 12376,
+      "ppid": 11124,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\\\?\\C:\\WINDOWS\\system32\\conhost.exe --headless --width 91 --height 12 --signal 0x5c4 --server 0x4b8",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759835474902,
+      "cpuPercent": 0.0013332771228818112,
+      "memBytes": 6483968
+    },
+    {
+      "pid": 12472,
+      "ppid": 3908,
+      "name": "ctfmon.exe",
+      "exe": "C:\\Windows\\System32\\ctfmon.exe",
+      "cmdline": "",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829386041,
+      "cpuPercent": 0.025014185431753638,
+      "memBytes": 24317952
+    },
+    {
+      "pid": 12804,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=54 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1841121721 --metrics-shmem-handle=9956,i,15985196684213941547,14948435234125560240,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=9432 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831199586,
+      "cpuPercent": 0.29931974056470334,
+      "memBytes": 193110016
+    },
+    {
+      "pid": 12972,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe\" --type=gpu-process --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Slack\" --gpu-preferences=SAAAAAAAAADgAAAIAAAAAAAAAAAAAGAAAQAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --field-trial-handle=1712,i,1255954878838365140,16667756370269634152,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=AllowAggressiveThrottlingWithWebSocket,CalculateNativeWinOcclusion,EnableWatermarkView,EnumerateDevicesRelaxedCache,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,LogJsConsoleMessages,PostQuantumKyber,RequestInitiatorSiteLockEnfocement,ScreenAIOCREnabled,SkipEmptyDisplayHotplugEvent,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation,WebRtcHideLocalIpsWithMdns,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=1708 /prefetch:2",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829391183,
+      "cpuPercent": 0.022989981667056382,
+      "memBytes": 174891008
+    },
+    {
+      "pid": 13052,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 13088,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=15 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=100989558 --skip-read-main-dll --metrics-shmem-handle=6244,i,17720579704164323827,13207218140763282122,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=7616 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829459310,
+      "cpuPercent": 0.2932677922519036,
+      "memBytes": 149041152
+    },
+    {
+      "pid": 13160,
+      "ppid": 1196,
+      "name": "PhoneExperienceHost.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.25072.63.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.25072.63.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe\" -ComServer:Background -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829387222,
+      "cpuPercent": 0.010748305932973603,
+      "memBytes": 169439232
+    },
+    {
+      "pid": 13172,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=64 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1865510959 --metrics-shmem-handle=11456,i,3087494868296164088,1295326684834794182,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=10776 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831223974,
+      "cpuPercent": 0.16987776117594053,
+      "memBytes": 259551232
+    },
+    {
+      "pid": 13180,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe --type=crashpad-handler --user-data-dir=C:\\Users\\riasat\\AppData\\Roaming\\Slack /prefetch:4 --no-upload-gzip --monitor-self-annotation=ptype=crashpad-handler --database=C:\\Users\\riasat\\AppData\\Roaming\\Slack\\Crashpad --url=https://slack.com/apps/sentryproxy/api/5277886/minidump/?sentry_key=fd30fe469dbf4aec9db40548e5acf91e --annotation=_productName=Slack --annotation=_version=4.46.99 --annotation=plat=Win64 --annotation=prod=Electron \"--annotation=sentry___initialScope={\\\"release\\\":\\\"Slack@4.46.99\\\",\\\"environment\\\":\\\"production\\\",\\\"user\\\":{\\\"id\\\":\\\"015801e4-1a33-4086-91c0-3910d702848c\\\"},\\\"tags\\\":{\\\"uuid\\\":\\\"015801e4-1a33-4086-91c0-3910d702848c\\\"},\\\"extra\\\":{\\\"sessionId\\\":\\\"MDE1ODAxZTQtMWEzMy00MDg2LTkxYzAtMzkxMGQ3MDI4NDhjXzE3NTk4MjkzOTA5MzQ=\\\"}}\" --annotation=ver=38.1.2 --initial-client-data=0x4d4,0x4d8,0x4dc,0x4d0,0x4e0,0x7ff73fdf0e14,0x7ff73fdf0e20,0x7ff73fdf0e30",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829391009,
+      "cpuPercent": 0,
+      "memBytes": 40001536
+    },
+    {
+      "pid": 13244,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=44755870 --metrics-shmem-handle=3368,i,12935933294056860852,15046091602380886273,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=3364 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829403075,
+      "cpuPercent": 0.007797900505266925,
+      "memBytes": 70647808
+    },
+    {
+      "pid": 13252,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 13260,
+      "ppid": 14296,
+      "name": "cmd.exe",
+      "exe": "C:\\Windows\\System32\\cmd.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\cmd.exe /c npx -y @modelcontextprotocol/server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831154404,
+      "cpuPercent": 0.00023445437605413885,
+      "memBytes": 4616192
+    },
+    {
+      "pid": 13516,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --no-pre-read-main-dll --metrics-shmem-handle=2356,i,15984729551526389905,13273544471615000160,524288 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=2332 /prefetch:13",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829402944,
+      "cpuPercent": 0.014110236517521817,
+      "memBytes": 23986176
+    },
+    {
+      "pid": 13620,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe\" --type=renderer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Slack\" --standard-schemes=app,slack-webapp-dev --enable-sandbox --secure-schemes=app,slack-webapp-dev --bypasscsp-schemes=slack-webapp-dev --cors-schemes=slack-webapp-dev --fetch-schemes=slack-webapp-dev --service-worker-schemes=slack-webapp-dev --app-user-model-id=com.squirrel.slack.slack --app-path=\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\resources\\app.asar\" --enable-sandbox --enable-blink-features=ExperimentalJSProfiler --disable-blink-features=CustomizableSelect --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=4 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=33949313 --field-trial-handle=1712,i,1255954878838365140,16667756370269634152,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=AllowAggressiveThrottlingWithWebSocket,CalculateNativeWinOcclusion,EnableWatermarkView,EnumerateDevicesRelaxedCache,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,LogJsConsoleMessages,PostQuantumKyber,RequestInitiatorSiteLockEnfocement,ScreenAIOCREnabled,SkipEmptyDisplayHotplugEvent,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation,WebRtcHideLocalIpsWithMdns,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=2932 --window-type=main /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829392277,
+      "cpuPercent": 0.7140749997676288,
+      "memBytes": 394031104
+    },
+    {
+      "pid": 13812,
+      "ppid": 1196,
+      "name": "TextInputHost.exe",
+      "exe": "C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe",
+      "cmdline": "\"C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe\" -ServerName:InputApp.AppXjd5de1g66v206tj52m9d0dtpppx4cgpn.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829393984,
+      "cpuPercent": 0.025037549580330328,
+      "memBytes": 198266880
+    },
+    {
+      "pid": 14116,
+      "ppid": 17516,
+      "name": "cmd.exe",
+      "exe": "C:\\Windows\\System32\\cmd.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c mcp-server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831165210,
+      "cpuPercent": 0.0004696686593551972,
+      "memBytes": 4669440
+    },
+    {
+      "pid": 14208,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe\" --type=utility --utility-sub-type=video_capture.mojom.VideoCaptureService --lang=en-US --service-sandbox-type=none --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Slack\" --standard-schemes=app,slack-webapp-dev --enable-sandbox --secure-schemes=app,slack-webapp-dev --bypasscsp-schemes=slack-webapp-dev --cors-schemes=slack-webapp-dev --fetch-schemes=slack-webapp-dev --service-worker-schemes=slack-webapp-dev --field-trial-handle=1712,i,1255954878838365140,16667756370269634152,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=AllowAggressiveThrottlingWithWebSocket,CalculateNativeWinOcclusion,EnableWatermarkView,EnumerateDevicesRelaxedCache,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,LogJsConsoleMessages,PostQuantumKyber,RequestInitiatorSiteLockEnfocement,ScreenAIOCREnabled,SkipEmptyDisplayHotplugEvent,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation,WebRtcHideLocalIpsWithMdns,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=3628 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829395842,
+      "cpuPercent": 0.0037100794475543853,
+      "memBytes": 128438272
+    },
+    {
+      "pid": 14216,
+      "ppid": 10772,
+      "name": "slack.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\slack\\app-4.46.99\\slack.exe\" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Slack\" --standard-schemes=app,slack-webapp-dev --enable-sandbox --secure-schemes=app,slack-webapp-dev --bypasscsp-schemes=slack-webapp-dev --cors-schemes=slack-webapp-dev --fetch-schemes=slack-webapp-dev --service-worker-schemes=slack-webapp-dev --field-trial-handle=1712,i,1255954878838365140,16667756370269634152,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports,EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=AllowAggressiveThrottlingWithWebSocket,CalculateNativeWinOcclusion,EnableWatermarkView,EnumerateDevicesRelaxedCache,HardwareMediaKeyHandling,IntensiveWakeUpThrottling,LogJsConsoleMessages,PostQuantumKyber,RequestInitiatorSiteLockEnfocement,ScreenAIOCREnabled,SkipEmptyDisplayHotplugEvent,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation,WebRtcHideLocalIpsWithMdns,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=3168 /prefetch:12",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829395844,
+      "cpuPercent": 0.0020405429304970984,
+      "memBytes": 89669632
+    },
+    {
+      "pid": 14296,
+      "ppid": 17616,
+      "name": "language_server_windows_x64.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\windsurf\\bin\\language_server_windows_x64.exe",
+      "cmdline": "c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\windsurf\\bin\\language_server_windows_x64.exe --api_server_url https://server.codeium.com --run_child --enable_lsp --extension_server_port 51274 --ide_name windsurf --csrf_token e9c26016-cd67-4ccf-8f89-8f1d44db2c94 --random_port --inference_api_server_url https://inference.codeium.com --database_dir C:\\Users\\riasat\\.codeium\\windsurf\\database\\9c0694567290725d9dcba14ade58e297 --enable_index_service --enable_local_search --search_max_workspace_file_count 5000 --indexed_files_retention_period_days 30 --workspace_id file_d_3A_Smarter_Services_Codebase_gooo_poc2 --sentry_telemetry --sentry_environment stable --codeium_dir .codeium/windsurf --parent_pipe_path \\\\.\\pipe\\server_63af6b12e3425989 --windsurf_version 1.12.12 --stdin_initial_metadata",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831151738,
+      "cpuPercent": 0.7410438936339395,
+      "memBytes": 347729920
+    },
+    {
+      "pid": 14332,
+      "ppid": 10428,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829402405,
+      "cpuPercent": 0.598344387778099,
+      "memBytes": 339701760
+    },
+    {
+      "pid": 14348,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --instant-process --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=93081265 --skip-read-main-dll --metrics-shmem-handle=3296,i,2589306706301395437,17799054093364627976,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=3340 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829451410,
+      "cpuPercent": 0.1243657958799562,
+      "memBytes": 18661376
+    },
+    {
+      "pid": 14420,
+      "ppid": 1196,
+      "name": "smartscreen.exe",
+      "exe": "C:\\Windows\\System32\\smartscreen.exe",
+      "cmdline": "C:\\Windows\\System32\\smartscreen.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837802062,
+      "cpuPercent": 0,
+      "memBytes": 10575872
+    },
+    {
+      "pid": 14440,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 14524,
+      "ppid": 1196,
+      "name": "SystemSettingsBroker.exe",
+      "exe": "C:\\Windows\\System32\\SystemSettingsBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\SystemSettingsBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759836926809,
+      "cpuPercent": 0.0385339328326656,
+      "memBytes": 33435648
+    },
+    {
+      "pid": 14688,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=10 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=50468861 --metrics-shmem-handle=6096,i,13357501636053328294,12635419859478731387,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=6132 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829408787,
+      "cpuPercent": 0.010404159472080702,
+      "memBytes": 63459328
+    },
+    {
+      "pid": 14760,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 14812,
+      "ppid": 1196,
+      "name": "LockApp.exe",
+      "exe": "C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe",
+      "cmdline": "\"C:\\Windows\\SystemApps\\Microsoft.LockApp_cw5n1h2txyewy\\LockApp.exe\" -ServerName:WindowsDefaultLockScreen.AppX7y4nbzq37zn4ks9k7amqjywdat7d3j2z.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831727556,
+      "cpuPercent": 0.002565116771558138,
+      "memBytes": 81633280
+    },
+    {
+      "pid": 14820,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=34 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1822467636 --metrics-shmem-handle=8912,i,7400579613869443937,12093949387899310604,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8836 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831180932,
+      "cpuPercent": 0.02259726854492355,
+      "memBytes": 76451840
+    },
+    {
+      "pid": 15004,
+      "ppid": 1196,
+      "name": "ShellExperienceHost.exe",
+      "exe": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe",
+      "cmdline": "\"C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe\" -ServerName:App.AppXtk181tbxbce2qsex02s8tw7hfxa9xb3t.mca",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829411590,
+      "cpuPercent": 0.009850050037083185,
+      "memBytes": 114905088
+    },
+    {
+      "pid": 15092,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829411673,
+      "cpuPercent": 0.0016726655528444816,
+      "memBytes": 31461376
+    },
+    {
+      "pid": 15244,
+      "ppid": 16312,
+      "name": "node.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Roaming\\nvm\\v20.19.3\\node.exe",
+      "cmdline": "\"node\"   \"C:\\Users\\riasat\\AppData\\Local\\npm-cache\\_npx\\ab5cd9f6d13a2312\\node_modules\\.bin\\\\..\\@modelcontextprotocol\\server-puppeteer\\dist\\index.js\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829484150,
+      "cpuPercent": 0.013872611911208484,
+      "memBytes": 43081728
+    },
+    {
+      "pid": 15308,
+      "ppid": 2200,
+      "name": "RtkAudUService64.exe",
+      "exe": "C:\\Windows\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_ed3f04e1261e4822\\RtkAudUService64.exe",
+      "cmdline": "\"C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\realtekservice.inf_amd64_ed3f04e1261e4822\\RtkAudUService64.exe\" -background",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829413359,
+      "cpuPercent": 0.0009294438200578667,
+      "memBytes": 4804608
+    },
+    {
+      "pid": 15520,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=31 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1802790595 --metrics-shmem-handle=7980,i,11183983660895157099,4376014258053663722,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7800 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831161255,
+      "cpuPercent": 0.26308926901160573,
+      "memBytes": 261414912
+    },
+    {
+      "pid": 15880,
+      "ppid": 16172,
+      "name": "language_server_windows_x64.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\windsurf\\bin\\language_server_windows_x64.exe",
+      "cmdline": "c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\windsurf\\bin\\language_server_windows_x64.exe --api_server_url https://server.codeium.com --run_child --enable_lsp --extension_server_port 63509 --ide_name windsurf --csrf_token 1b3e5673-06a0-48cc-bd6f-7bf215968a5e --random_port --inference_api_server_url https://inference.codeium.com --database_dir C:\\Users\\riasat\\.codeium\\windsurf\\database\\9c0694567290725d9dcba14ade58e297 --enable_index_service --enable_local_search --search_max_workspace_file_count 5000 --indexed_files_retention_period_days 30 --workspace_id file_d_3A_Smarter_Services_Codebase_aws_20amplify_liveness_testing_10 --sentry_telemetry --sentry_environment stable --codeium_dir .codeium/windsurf --parent_pipe_path \\\\.\\pipe\\server_fd004af37da189b2 --windsurf_version 1.12.12 --stdin_initial_metadata",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829433722,
+      "cpuPercent": 0.7140546790214873,
+      "memBytes": 472612864
+    },
+    {
+      "pid": 15912,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=4748,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4800 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829423518,
+      "cpuPercent": 0.1799716091711791,
+      "memBytes": 209608704
+    },
+    {
+      "pid": 16004,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=14 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=100897604 --skip-read-main-dll --metrics-shmem-handle=7388,i,6397436014406973347,15978824582662965682,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=7348 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829459237,
+      "cpuPercent": 0.16597470516186089,
+      "memBytes": 14823424
+    },
+    {
+      "pid": 16068,
+      "ppid": 11124,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\\\?\\C:\\WINDOWS\\system32\\conhost.exe --headless --width 38 --height 11 --signal 0x444 --server 0x45c",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829425498,
+      "cpuPercent": 0.007818595165130194,
+      "memBytes": 6221824
+    },
+    {
+      "pid": 16088,
+      "ppid": 10428,
+      "name": "notepad++.exe",
+      "exe": "C:\\Program Files\\Notepad++\\notepad++.exe",
+      "cmdline": "\"C:\\Program Files\\Notepad++\\notepad++.exe\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829447407,
+      "cpuPercent": 0.012505154357202381,
+      "memBytes": 30556160
+    },
+    {
+      "pid": 16112,
+      "ppid": 2200,
+      "name": "LocationNotificationWindows.exe",
+      "exe": "C:\\Windows\\System32\\LocationNotificationWindows.exe",
+      "cmdline": "\"C:\\WINDOWS\\System32\\LocationNotificationWindows.exe\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829422739,
+      "cpuPercent": 0,
+      "memBytes": 2359296
+    },
+    {
+      "pid": 16172,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --dns-result-order=ipv4first --inspect-port=0 --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=4736,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4772 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829423387,
+      "cpuPercent": 0.5508852414457783,
+      "memBytes": 298524672
+    },
+    {
+      "pid": 16256,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=45 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1795562973 --metrics-shmem-handle=920,i,10094160518938818934,11502546619370314738,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=4072 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831154027,
+      "cpuPercent": 0.13456602780200133,
+      "memBytes": 146386944
+    },
+    {
+      "pid": 16312,
+      "ppid": 2780,
+      "name": "cmd.exe",
+      "exe": "C:\\Windows\\System32\\cmd.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\cmd.exe /d /s /c mcp-server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829484026,
+      "cpuPercent": 0.00018746361964919612,
+      "memBytes": 4669440
+    },
+    {
+      "pid": 16380,
+      "ppid": 16172,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\html-language-features\\server\\dist\\node\\htmlServerMain --node-ipc --clientProcessId=16172",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829447382,
+      "cpuPercent": 0.05337987927281882,
+      "memBytes": 169132032
+    },
+    {
+      "pid": 16416,
+      "ppid": 11124,
+      "name": "powershell.exe",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "cmdline": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -noexit -command \"try { . \\\"c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\out\\vs\\workbench\\contrib\\terminal\\common\\scripts\\shellIntegration.ps1\\\" } catch {}\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829425690,
+      "cpuPercent": 0.007818738935926819,
+      "memBytes": 98934784
+    },
+    {
+      "pid": 16500,
+      "ppid": 11124,
+      "name": "powershell.exe",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "cmdline": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -noexit -command \"try { . \\\"c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\out\\vs\\workbench\\contrib\\terminal\\common\\scripts\\shellIntegration.ps1\\\" } catch {}\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831151603,
+      "cpuPercent": 0.011951829335348082,
+      "memBytes": 96673792
+    },
+    {
+      "pid": 16544,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=33 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1810202252 --metrics-shmem-handle=8724,i,16349695571095779376,9337610656773302830,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=8364 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831168666,
+      "cpuPercent": 0.023964966898150725,
+      "memBytes": 83324928
+    },
+    {
+      "pid": 16584,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=18 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=114619506 --skip-read-main-dll --metrics-shmem-handle=7900,i,16705666601304822876,5745207856200480009,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=7144 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829472938,
+      "cpuPercent": 0.04942448397349902,
+      "memBytes": 9641984
+    },
+    {
+      "pid": 16688,
+      "ppid": 16172,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe --max-old-space-size=3072 c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\node_modules\\typescript\\lib\\tsserver.js --serverMode partialSemantic --useInferredProjectPerProjectRoot --disableAutomaticTypingAcquisition --cancellationPipeName C:\\Users\\riasat\\AppData\\Local\\Temp\\vscode-typescript\\124167addc893345d535\\tscancellation-1b84ee28c63f3031fece.tmp* --locale en --noGetErrOnBackgroundUpdate --canUseWatchEvents --validateDefaultNpmLocation --useNodeIpc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829428295,
+      "cpuPercent": 0.0638726909608114,
+      "memBytes": 156999680
+    },
+    {
+      "pid": 16712,
+      "ppid": 16172,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe --max-old-space-size=3072 c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\node_modules\\typescript\\lib\\tsserver.js --useInferredProjectPerProjectRoot --enableTelemetry --cancellationPipeName C:\\Users\\riasat\\AppData\\Local\\Temp\\vscode-typescript\\124167addc893345d535\\tscancellation-b9c20ab267c1e3837e9d.tmp* --locale en --noGetErrOnBackgroundUpdate --canUseWatchEvents --validateDefaultNpmLocation --useNodeIpc",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829428313,
+      "cpuPercent": 0.5921733773719637,
+      "memBytes": 1427804160
+    },
+    {
+      "pid": 16788,
+      "ppid": 16172,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:\\Users\\riasat\\.windsurf\\extensions\\formulahendry.auto-rename-tag-0.1.10\\packages\\server\\dist\\serverMain.js --node-ipc --clientProcessId=16172",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829428428,
+      "cpuPercent": 0.002420866136704324,
+      "memBytes": 101576704
+    },
+    {
+      "pid": 16844,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=9 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=100385333 --skip-read-main-dll --metrics-shmem-handle=5740,i,821696849750537145,18423429893272157061,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=5748 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829458704,
+      "cpuPercent": 0.05102225840145897,
+      "memBytes": 9736192
+    },
+    {
+      "pid": 16960,
+      "ppid": 11124,
+      "name": "powershell.exe",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "cmdline": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -noexit -command \"try { . \\\"c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\out\\vs\\workbench\\contrib\\terminal\\common\\scripts\\shellIntegration.ps1\\\" } catch {}\"",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829433567,
+      "cpuPercent": 0.0031676840672057852,
+      "memBytes": 93470720
+    },
+    {
+      "pid": 16980,
+      "ppid": 15880,
+      "name": "cmd.exe",
+      "exe": "C:\\Windows\\System32\\cmd.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\cmd.exe /c npx -y @modelcontextprotocol/server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829436669,
+      "cpuPercent": 0.00018640319475017505,
+      "memBytes": 4554752
+    },
+    {
+      "pid": 16984,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=4848,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=3692 /prefetch:12",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829433555,
+      "cpuPercent": 0.0013043369557939682,
+      "memBytes": 93638656
+    },
+    {
+      "pid": 16992,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=30 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1800870055 --metrics-shmem-handle=7884,i,14717122792118064691,13065375483786977655,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7856 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831159334,
+      "cpuPercent": 0.32541754525409095,
+      "memBytes": 217210880
+    },
+    {
+      "pid": 17064,
+      "ppid": 15880,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0x4",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829433737,
+      "cpuPercent": 0,
+      "memBytes": 10313728
+    },
+    {
+      "pid": 17228,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=65 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1885835755 --metrics-shmem-handle=9532,i,14779195997632227997,15634247872964383015,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=11244 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831244299,
+      "cpuPercent": 0.036122997870650556,
+      "memBytes": 80818176
+    },
+    {
+      "pid": 17264,
+      "ppid": 11124,
+      "name": "conhost.exe",
+      "exe": "C:\\Windows\\System32\\conhost.exe",
+      "cmdline": "\\\\?\\C:\\WINDOWS\\system32\\conhost.exe --headless --width 80 --height 30 --signal 0x4d8 --server 0x4d4",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829433379,
+      "cpuPercent": 0,
+      "memBytes": 6148096
+    },
+    {
+      "pid": 17280,
+      "ppid": 16712,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:/Users/riasat/AppData/Local/Programs/Windsurf/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation C:/Users/riasat/AppData/Local/Microsoft/TypeScript/5.8 --enableTelemetry --typesMapLocation c:/Users/riasat/AppData/Local/Programs/Windsurf/resources/app/extensions/node_modules/typescript/lib/typesMap.json --validateDefaultNpmLocation",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829429799,
+      "cpuPercent": 0.0072637429052065244,
+      "memBytes": 117383168
+    },
+    {
+      "pid": 17512,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=renderer --dma-cps-flags=2048 --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --js-flags=--ms-user-locale= --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=35 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=282308663 --skip-read-main-dll --metrics-shmem-handle=6292,i,11647632129388107800,8109719359820198169,2097152 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=788 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829640627,
+      "cpuPercent": 0.00038210188332055665,
+      "memBytes": 30609408
+    },
+    {
+      "pid": 17516,
+      "ppid": 13260,
+      "name": "node.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Roaming\\nvm\\v20.19.3\\node.exe",
+      "cmdline": "\"C:\\Program Files\\nodejs\\\\node.exe\"  \"C:\\Program Files\\nodejs\\node_modules\\npm\\bin\\npx-cli.js\" -y @modelcontextprotocol/server-puppeteer",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831154762,
+      "cpuPercent": 0.11371193483792438,
+      "memBytes": 71348224
+    },
+    {
+      "pid": 17524,
+      "ppid": 14332,
+      "name": "chrome.exe",
+      "exe": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cmdline": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\" --type=renderer --enable-dinosaur-easter-egg-alt-images --origin-trial-disabled-features=CanvasTextNg --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=27 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1797659763 --metrics-shmem-handle=7340,i,2853188962196268895,16825814976961533181,2097152 --field-trial-handle=1880,i,935829142741317654,5434407749019836312,262144 --variations-seed-version=20251006-180036.353000 --mojo-platform-channel-handle=7336 /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831156124,
+      "cpuPercent": 0.2213730348868553,
+      "memBytes": 189739008
+    },
+    {
+      "pid": 17616,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=\"MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.localhost 127.0.0.1, MAP e.localhost 127.0.0.1, MAP f.localhost 127.0.0.1, MAP g.localhost 127.0.0.1, MAP h.localhost 127.0.0.1, MAP i.localhost 127.0.0.1, MAP j.localhost 127.0.0.1, MAP k.localhost 127.0.0.1, MAP l.localhost 127.0.0.1, MAP m.localhost 127.0.0.1, MAP n.localhost 127.0.0.1, MAP o.localhost 127.0.0.1, MAP p.localhost 127.0.0.1, MAP q.localhost 127.0.0.1, MAP r.localhost 127.0.0.1, MAP s.localhost 127.0.0.1, MAP t.localhost 127.0.0.1, MAP u.localhost 127.0.0.1, MAP v.localhost 127.0.0.1, MAP w.localhost 127.0.0.1, MAP x.localhost 127.0.0.1, MAP y.localhost 127.0.0.1, MAP z.localhost 127.0.0.1\" --dns-result-order=ipv4first --inspect-port=0 --video-capture-use-gpu-memory-buffer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --field-trial-handle=3608,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=4608 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831146836,
+      "cpuPercent": 0.47725620058494733,
+      "memBytes": 240705536
+    },
+    {
+      "pid": 17904,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18000,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18064,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18092,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18100,
+      "ppid": 14116,
+      "name": "node.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Roaming\\nvm\\v20.19.3\\node.exe",
+      "cmdline": "\"node\"   \"C:\\Users\\riasat\\AppData\\Local\\npm-cache\\_npx\\ab5cd9f6d13a2312\\node_modules\\.bin\\\\..\\@modelcontextprotocol\\server-puppeteer\\dist\\index.js\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831165283,
+      "cpuPercent": 0.01714237566413735,
+      "memBytes": 45404160
+    },
+    {
+      "pid": 18156,
+      "ppid": 3968,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe\" --type=renderer --user-data-dir=\"C:\\Users\\riasat\\AppData\\Roaming\\Windsurf\" --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file --cors-schemes=vscode-webview,vscode-file --fetch-schemes=vscode-webview,vscode-file --service-worker-schemes=vscode-webview --code-cache-schemes=vscode-webview,vscode-file --app-user-model-id=Exafunction.Windsurf --app-path=\"C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\" --enable-sandbox --enable-blink-features=HighlightAPI --disable-blink-features=FontMatchingCTMigration,StandardizedBrowserZoom, --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1.5 --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=14 --time-ticks-at-unix-epoch=-1759829358317444 --launch-time-ticks=1693183102 --field-trial-handle=4576,i,7509307568802696155,11500077358606123903,262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports --disable-features=CalculateNativeWinOcclusion,SpareRendererForSitePerProcess,WinDelaySpellcheckServiceInit,WinRetrieveSuggestionsOnlyOnDemand --variations-seed-version --mojo-platform-channel-handle=3780 --vscode-window-config=vscode:3fc96ca1-d2ea-4f27-b88b-62ea238ca1bb /prefetch:1",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759831051655,
+      "cpuPercent": 10.94944547541448,
+      "memBytes": 446320640
+    },
+    {
+      "pid": 18212,
+      "ppid": 1036,
+      "name": "svchost.exe",
+      "exe": "C:\\Windows\\System32\\svchost.exe",
+      "cmdline": "C:\\WINDOWS\\system32\\svchost.exe -k UnistackSvcGroup",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829501607,
+      "cpuPercent": 0.00018785647558919826,
+      "memBytes": 13434880
+    },
+    {
+      "pid": 18224,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18300,
+      "ppid": 17616,
+      "name": "Windsurf.exe",
+      "exe": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe",
+      "cmdline": "C:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\Windsurf.exe c:\\Users\\riasat\\AppData\\Local\\Programs\\Windsurf\\resources\\app\\extensions\\markdown-language-features\\dist\\serverWorkerMain --node-ipc --clientProcessId=17616",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837209212,
+      "cpuPercent": 0.015370713721419023,
+      "memBytes": 115961856
+    },
+    {
+      "pid": 18380,
+      "ppid": 8196,
+      "name": "msedge.exe",
+      "exe": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "cmdline": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --video-capture-use-gpu-memory-buffer --no-pre-read-main-dll --ram-no-pressure-read-main-dll --metrics-shmem-handle=6912,i,12541151901482965700,618667902206099697,524288 --field-trial-handle=1884,i,7659654896949154403,11979010172400883771,262144 --variations-seed-version --mojo-platform-channel-handle=8156 /prefetch:14",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829511224,
+      "cpuPercent": 0.0005642207048495255,
+      "memBytes": 23506944
+    },
+    {
+      "pid": 18428,
+      "ppid": 1196,
+      "name": "RuntimeBroker.exe",
+      "exe": "C:\\Windows\\System32\\RuntimeBroker.exe",
+      "cmdline": "C:\\Windows\\System32\\RuntimeBroker.exe -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759829511277,
+      "cpuPercent": 0.0018807463893360402,
+      "memBytes": 22360064
+    },
+    {
+      "pid": 18548,
+      "ppid": 1196,
+      "name": "OpenConsole.exe",
+      "exe": "C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.22.12111.0_x64__8wekyb3d8bbwe\\OpenConsole.exe",
+      "cmdline": "\"C:\\Program Files\\WindowsApps\\Microsoft.WindowsTerminal_1.22.12111.0_x64__8wekyb3d8bbwe\\OpenConsole.exe\" -Embedding",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837802102,
+      "cpuPercent": 0,
+      "memBytes": 11513856
+    },
+    {
+      "pid": 18728,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 18924,
+      "ppid": 1036,
+      "name": "",
+      "exe": "",
+      "cmdline": "",
+      "username": "",
+      "createTime": 0,
+      "cpuPercent": 0,
+      "memBytes": 0
+    },
+    {
+      "pid": 19192,
+      "ppid": 19204,
+      "name": "sysprobe.exe",
+      "exe": "D:\\Smarter_Services\\Codebase\\gooo\\poc2\\sysprobe.exe",
+      "cmdline": "\"D:\\Smarter_Services\\Codebase\\gooo\\poc2\\sysprobe.exe\" dump --output a.json",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837817634,
+      "cpuPercent": 79.25915274940978,
+      "memBytes": 12271616
+    },
+    {
+      "pid": 19204,
+      "ppid": 10428,
+      "name": "powershell.exe",
+      "exe": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "cmdline": "\"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" ",
+      "username": "ENOSISBD\\riasat",
+      "createTime": 1759837802082,
+      "cpuPercent": 2.2850845579855865,
+      "memBytes": 80420864
+    }
+  ],
+  "virtualization": {
+    "isVirtualized": false
+  },
+  "system": {
+    "hostname": "RIASATLAP",
+    "manufacturer": "LENOVO",
+    "model": "20TBS4A400",
+    "serialNumber": "PF3DJHGG",
+    "uuid": "401EB74C-22F9-11B2-A85C-A9040EA140D7"
+  },
+  "usb": [
+    {
+      "name": "Generic USB Hub",
+      "vendorId": "17ef",
+      "productId": "7225",
+      "status": "OK"
+    },
+    {
+      "name": "USB Composite Device",
+      "vendorId": "09da",
+      "productId": "2403",
+      "status": "OK"
+    },
+    {
+      "name": "USB Root Hub (USB 3.0)",
+      "status": "OK"
+    },
+    {
+      "name": "USB Root Hub (USB 3.0)",
+      "status": "OK"
+    },
+    {
+      "name": "USB Composite Device",
+      "vendorId": "046d",
+      "productId": "c31c",
+      "status": "OK"
+    },
+    {
+      "name": "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)",
+      "status": "OK"
+    },
+    {
+      "name": "USB Composite Device",
+      "vendorId": "04f2",
+      "productId": "b725",
+      "status": "OK"
+    },
+    {
+      "name": "Generic SuperSpeed USB Hub",
+      "vendorId": "17ef",
+      "productId": "721d",
+      "status": "OK"
+    },
+    {
+      "name": "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)",
+      "status": "OK"
+    }
+  ],
+  "bluetooth": [
+    {
+      "name": "EDIFIER X3 Lite",
+      "status": "OK",
+      "extra": "BTHENUM\\DEV_08F0B6583CFB\\7\u0026179E58E6\u00260\u0026BLUETOOTHDEVICE_08F0B6583CFB"
+    },
+    {
+      "name": "Microsoft Bluetooth LE Enumerator",
+      "status": "OK",
+      "extra": "BTH\\MS_BTHLE\\6\u00261BDCB0FE\u00262\u00263"
+    },
+    {
+      "name": "Intel(R) Wireless Bluetooth(R)",
+      "status": "OK",
+      "extra": "USB\\VID_8087\u0026PID_0AAA\\5\u002631036E8E\u00260\u002610"
+    },
+    {
+      "name": "EDIFIER X3 Lite Avrcp Transport",
+      "status": "OK",
+      "extra": "BTHENUM\\{0000110C-0000-1000-8000-00805F9B34FB}_VID\u0026000105D6_PID\u0026000A\\7\u0026179E58E6\u00260\u002608F0B6583CFB_C00000000"
+    },
+    {
+      "name": "EDIFIER X3 Lite Avrcp Transport",
+      "status": "OK",
+      "extra": "BTHENUM\\{0000110E-0000-1000-8000-00805F9B34FB}_VID\u0026000105D6_PID\u0026000A\\7\u0026179E58E6\u00260\u002608F0B6583CFB_C00000000"
+    },
+    {
+      "name": "Microsoft Bluetooth Enumerator",
+      "status": "OK",
+      "extra": "BTH\\MS_BTHBRB\\6\u00261BDCB0FE\u00262\u00261"
+    },
+    {
+      "name": "Bluetooth Device (RFCOMM Protocol TDI)",
+      "status": "OK",
+      "extra": "BTH\\MS_RFCOMM\\6\u00261BDCB0FE\u00262\u00260"
+    }
+  ],
+  "displays": [
+    {
+      "name": "LCD 1920x1080",
+      "extra": "DISPLAY\\LEN40A6\\4\u0026C0B3F9\u00260\u0026UID8388688"
+    }
+  ],
+  "networkAdapters": [
+    {
+      "name": "Local Area Connection",
+      "mac": "00:ff:b4:c9:28:12",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::f425:9c0e:c02f:99e3",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.211.23",
+          "family": "ipv4"
+        }
+      ]
+    },
+    {
+      "name": "Local Area Connection 2",
+      "mac": "00:ff:0d:f0:76:8b",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::2d4b:96ea:1546:18bc",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.4.182",
+          "family": "ipv4"
+        }
+      ]
+    },
+    {
+      "name": "Ethernet 3",
+      "mac": "60:6d:3c:4f:08:d2",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::eb3f:da6b:2aaf:1861",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.173.190",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "Ethernet",
+      "mac": "84:a9:38:e1:65:55",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::c73c:cfe2:c5d8:fe37",
+          "family": "ipv6"
+        },
+        {
+          "addr": "192.168.3.233",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "up",
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "OpenVPN Connect DCO Adapter",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::6ab:f11f:f9f8:6d91",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.98.171",
+          "family": "ipv4"
+        }
+      ]
+    },
+    {
+      "name": "Wi-Fi",
+      "mac": "0c:9a:3c:9a:11:40",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "169.254.31.242",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "Local Area Connection* 1",
+      "mac": "0c:9a:3c:9a:11:41",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::832c:846:b24:9fa0",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.4.78",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "Local Area Connection* 10",
+      "mac": "0e:9a:3c:9a:11:40",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::6bdf:e511:3684:a066",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.73.69",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "Bluetooth Network Connection",
+      "mac": "0c:9a:3c:9a:11:44",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::f913:6daf:42e7:cb1f",
+          "family": "ipv6"
+        },
+        {
+          "addr": "169.254.243.25",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "broadcast",
+        "multicast"
+      ]
+    },
+    {
+      "name": "Loopback Pseudo-Interface 1",
+      "mtu": -1,
+      "ips": [
+        {
+          "addr": "::1",
+          "family": "ipv6"
+        },
+        {
+          "addr": "127.0.0.1",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "up",
+        "loopback",
+        "multicast"
+      ]
+    },
+    {
+      "name": "vEthernet (Default Switch)",
+      "mac": "00:15:5d:56:7b:4b",
+      "mtu": 1500,
+      "ips": [
+        {
+          "addr": "fe80::83ca:62f2:4b4:39ec",
+          "family": "ipv6"
+        },
+        {
+          "addr": "172.23.64.1",
+          "family": "ipv4"
+        }
+      ],
+      "flags": [
+        "up",
+        "broadcast",
+        "multicast"
+      ]
+    }
+  ]
+}
